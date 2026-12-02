@@ -4,6 +4,7 @@
   "compileOnSave": false,
   "compilerOptions": {
     "allowJs": true,
+      "noEmit": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,

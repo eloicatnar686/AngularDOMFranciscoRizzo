@@ -1,5 +1,5 @@
 import { Component, AfterViewInit } from '@angular/core';
-import { yellowSubmarine } from './funcions.js';
+import { yellowSubmarine, changeSize } from './funcions.js';
 
 @Component({
   selector: 'app-root',
@@ -27,6 +27,7 @@ export class App implements AfterViewInit {
     // Ejercicio 3
     yellowSubmarine('titulo');
 
+// Ejercicio 4
+    changeSize('tabla');
   }
-
 }
