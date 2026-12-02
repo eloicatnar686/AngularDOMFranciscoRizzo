@@ -18,3 +18,19 @@ export function changeSize(id) {
     tabla.style.height = "200px";
   }
 }
+
+// Ejercicio 6
+export function countWords(id) {
+
+  let parrafo = document.getElementById(id);
+  let resultado = document.getElementById("resultado");
+
+  if (parrafo && resultado) {
+
+    let texto = parrafo.innerText.trim();
+    let palabras = texto === "" ? 0 : texto.split(/\s+/).length;
+
+    resultado.innerText = "Número de palabras: " + palabras;
+  }
+}
+
