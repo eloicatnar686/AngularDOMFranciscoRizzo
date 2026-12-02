@@ -9,10 +9,18 @@ export class App implements AfterViewInit {
 
   ngAfterViewInit(): void {
 
+    // Ejercicio 1
     let texto = document.getElementById('texto');
 
     if (texto) {
       texto.innerText = texto.innerText.toUpperCase();
+    }
+
+    // Ejercicio 2
+    let url = document.getElementById('url');
+
+    if (url) {
+      url.innerText = document.URL;
     }
 
   }
