@@ -1,1 +1,15 @@
 <div>{{ texto }}</div>
+
+<hr>
+
+<h2>Ejercicio 12</h2>
+
+<p>Título: {{ llibre.titol }}</p>
+
+<p>Temáticas:</p>
+
+<ul>
+  @for (tematica of llibre.tematiques; track $index) {
+    <li>{{ tematica }}</li>
+  }
+</ul>

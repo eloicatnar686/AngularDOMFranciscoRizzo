@@ -1,4 +1,5 @@
 import { Injectable } from '@angular/core';
+import { Llibre } from './llibre';
 
 @Injectable({
   providedIn: 'root'
@@ -14,4 +15,16 @@ export class Exercici10 {
   getTexto(): string {
     return this.texto;
   }
+
+  // Ejercicio 12
+
+  llibre: Llibre = new Llibre(
+    'Aprender Angular',
+    ['Programación', 'JavaScript', 'Desarrollo web']
+  );
+
+  getLlibre(): Llibre {
+    return this.llibre;
+  }
+
 }
