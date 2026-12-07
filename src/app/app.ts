@@ -1,7 +1,9 @@
 import { Component, AfterViewInit } from '@angular/core';
 import { yellowSubmarine, changeSize, countWords, addImage } from './funcions.js';
-
+import { PrimerEx10 } from './primer-ex10/primer-ex10';
+import { SegonEx10 } from './segon-ex10/segon-ex10';
 @Component({
+  imports: [PrimerEx10, SegonEx10],
   selector: 'app-root',
   templateUrl: './app.html',
   styleUrl: './app.css'
