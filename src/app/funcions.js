@@ -34,3 +34,18 @@ export function countWords(id) {
   }
 }
 
+// Ejercicio 7
+export function addImage() {
+
+  let imagen = document.createElement("img");
+
+  imagen.src = "imagen.jpg";
+  imagen.alt = "Imagen del ejercicio 7";
+  imagen.style.width = "300px";
+
+  let contenedor = document.getElementById("imagen");
+
+  if (contenedor) {
+    contenedor.appendChild(imagen);
+  }
+}

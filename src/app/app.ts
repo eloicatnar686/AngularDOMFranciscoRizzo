@@ -1,5 +1,5 @@
 import { Component, AfterViewInit } from '@angular/core';
-import { yellowSubmarine, changeSize, countWords } from './funcions.js';
+import { yellowSubmarine, changeSize, countWords, addImage } from './funcions.js';
 
 @Component({
   selector: 'app-root',
@@ -33,5 +33,7 @@ export class App implements AfterViewInit {
     // Ejercicio 6
     countWords('parrafo');
 
+    // Ejercicio 7
+    addImage();
   }
 }
